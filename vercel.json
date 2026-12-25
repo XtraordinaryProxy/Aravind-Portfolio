@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/case-studies/ai-ping.html", "destination": "/case-studies/doneflare.html", "permanent": true }
+  ]
+}
