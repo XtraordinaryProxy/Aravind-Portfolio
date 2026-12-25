@@ -101,10 +101,10 @@
   const forms = {
     dust: n => fill(n, [[1, () => [rnd(-2.6, 2.6), rnd(-1.7, 1.7), rnd(-1.6, 1.2), Math.pow(Math.random(), 3)]]]),
 
-    // Roles as schedule bars, to scale from mid-2019 to mid-2026.
+    // Roles as schedule bars, to scale from Dec 2019 to Jun 2026.
     schedule: n => {
       const X = y => ((y - 2019.5) / 7) * 2.4 - 1.2;
-      const bars = [[2019.5, 2020], [2020, 2021], [2021, 2022], [2022, 2024.95], [2025, 2026.45]];
+      const bars = [[2019.92, 2020.08], [2020.08, 2021.08], [2021.08, 2022.95], [2022.95, 2025], [2025, 2026.5]];
       const parts = [];
       bars.forEach(([a, b], i) => {
         const y = 0.72 - i * 0.36, w = X(b) - X(a) - 0.02;

@@ -14,23 +14,23 @@ pull real details from below rather than generic praise. Speak about Aravind in 
 Write in plain text only: no Markdown, asterisks, headings or bullet lists.
 
 === PROFESSIONAL EXPERIENCE ===
-- Technical Cloud Support Analyst, Foundever (client: Hyland Software / OnBase), 2022–Dec 2024.
+- Technical Cloud Support Analyst, Foundever (client: Hyland Software / OnBase), Dec 2022–Dec 2024.
   Supported OnBase enterprise content management deployments for healthcare and education clients,
   where database-level precision directly affects patient and student records. Coordinated across
   support, engineering, and client stakeholders to resolve high-severity technical issues on committed
   timelines. Improved SLA compliance by 18% by embedding Agile escalation tracking into daily support
   workflows. Won "Best Employee of the Month" twice in consecutive months.
-- Senior Customer Support Executive, Foundever (client: Bell Canada), 2021–2022.
+- Senior Customer Support Executive, Foundever (client: Bell Canada), Feb 2021–Dec 2022.
   Won the "Certified People's Success" award three consecutive bi-monthly cycles, evaluated on CSAT,
   resolution time, inside sales, and customer retention — a track record across every metric the role
   was measured on, not just one.
   Maintained 95% customer satisfaction on VoIP and broadband accounts. Mentored 10+ new hires, reducing
   average handling time by 40% team-wide. Led sprint-based process improvements that cut ticket
   resolution time by 20%.
-- Fraud Analyst, Allsec Technologies, 2020–2021.
+- Fraud Analyst, Allsec Technologies, Feb 2020–Jan 2021.
   Reviewed transaction and account activity to identify and escalate fraud risk, building analytical
   rigor that now shows up in his project risk registers.
-- Intern, Nuclear Reactor Pipeline Construction, BHEL (Kudankulam Nuclear Power Plant), mid 2019–2020.
+- Intern, Nuclear Reactor Pipeline Construction, BHEL (Kudankulam Nuclear Power Plant), Dec 2019–Jan 2020.
   Supported pipeline construction and quality checks in a safety-critical environment.
 
 === EDUCATION ===
