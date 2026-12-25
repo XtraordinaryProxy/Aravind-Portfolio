@@ -292,7 +292,8 @@
   <button id="motion" class="plain">Pause motion</button>
 </footer>
 
-<button id="ask" class="btn small" aria-expanded="false" aria-controls="askPanel" aria-label="Ask about Aravind, AI assistant">Ask<span> about Aravind</span></button>
+<!-- Chat is hidden until the API account has credits. To bring it back, remove "hidden" below. -->
+<button id="ask" hidden class="btn small" aria-expanded="false" aria-controls="askPanel" aria-label="Ask about Aravind, AI assistant">Ask<span> about Aravind</span></button>
 <div id="askPanel" role="dialog" aria-labelledby="askTitle" hidden>
   <div class="ask-head"><h2 id="askTitle">Ask about Aravind</h2><button id="askClose" class="plain">Close</button></div>
   <div id="askLog" aria-live="polite"><p class="bot">I’m an AI assistant that knows Aravind’s experience, projects and skills. What would you like to know?</p></div>

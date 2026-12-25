@@ -129,6 +129,7 @@ footer { padding: 28px var(--gutter) 34px; display: flex; flex-wrap: wrap; gap: 
 
 /* Assistant */
 #ask { position: fixed; right: 20px; bottom: 20px; z-index: 15; background: var(--ink); }
+#ask[hidden] { display: none; }
 #ask:hover { background: var(--accent); }
 #askPanel { position: fixed; right: 20px; bottom: 76px; z-index: 25; width: min(390px, calc(100vw - 40px)); max-height: min(580px, calc(100svh - 110px)); display: flex; flex-direction: column; background: var(--bg); border: 1px solid var(--mute); border-radius: 10px; overflow: hidden; }
 #askPanel[hidden] { display: none; }
