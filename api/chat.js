@@ -17,18 +17,24 @@ pull real details from below rather than generic praise. Speak about Aravind in 
   Supported OnBase enterprise content management deployments for healthcare and education clients,
   where database-level precision directly affects patient and student records. Coordinated across
   support, engineering, and client stakeholders to resolve high-severity technical issues on committed
-  timelines. Won "Best Employee of the Month" twice in consecutive months.
+  timelines. Improved SLA compliance by 18% by embedding Agile escalation tracking into daily support
+  workflows. Won "Best Employee of the Month" twice in consecutive months.
 - Senior Customer Support Executive, Foundever (client: Bell Canada), 2021–2022.
   Won the "Certified People's Success" award three consecutive bi-monthly cycles, evaluated on CSAT,
   resolution time, inside sales, and customer retention — a track record across every metric the role
   was measured on, not just one.
+  Maintained 95% customer satisfaction on VoIP and broadband accounts. Mentored 10+ new hires, reducing
+  average handling time by 40% team-wide. Led sprint-based process improvements that cut ticket
+  resolution time by 20%.
 - Fraud Analyst, Allsec Technologies, 2020–2021.
   Reviewed transaction and account activity to identify and escalate fraud risk, building analytical
   rigor that now shows up in his project risk registers.
+- Intern, Nuclear Reactor Pipeline Construction, BHEL (Kudankulam Nuclear Power Plant), mid 2019–2020.
+  Supported pipeline construction and quality checks in a safety-critical environment.
 
 === EDUCATION ===
-- Master of Science in Project Management, Northeastern University, College of Professional Studies
-  (Boston & Silicon Valley campuses), Jan 2025–Jun 2026. Coursework spanning project planning, business
+- Master of Science in Project Management (completed), Northeastern University, College of Professional
+  Studies (Boston & Silicon Valley campuses), Jan 2025–Jun 2026. Coursework spanning project planning, business
   analysis, agile governance, and global project management, always applied to real sponsor data rather
   than hypothetical case studies. Certification focus: PMP and PMI-ACP.
 - Bachelor of Engineering in Mechanical Engineering, St Joseph's Institute of Technology, 2015–2019.
@@ -36,19 +42,25 @@ pull real details from below rather than generic praise. Speak about Aravind in 
   electronics).
 
 === PROJECTS ===
-- AI-Ping (October 2026, working Windows prototype): an independent product built iteratively with AI coding
+- Doneflare (formerly AI-Ping; preparing for public beta, not publicly released yet): an independent product built iteratively with AI coding
   tools. A draggable floating icon expands into a status panel. Distinct colors and repeated chimes identify
   AI response endings; GitHub Actions monitoring adds repository/workflow titles and passed/failed/cancelled
   outcomes. Uses Python/Tkinter, a C# accessibility probe, a Chrome extension and the existing GitHub CLI login.
   The user confirmed the improved chime was audible; 23 automated checks passed and access to nine owned
   repositories was verified. Desktop/browser detection is experimental, not proof that a task succeeded.
-  Case study: /case-studies/ai-ping.html. Source is private; do not imply a public download or broad adoption.
+  Case study: /case-studies/doneflare.html. Runs locally and never reads prompts or answers. Source is private; do not imply a public download or broad adoption.
 - ZEUS (in development): an independent self-hosted personal intelligence system combining model routing,
   policy checks, a capability registry, device agents, memory/provenance and web/voice interfaces. Emphasizes
   approval boundaries, traceable evidence and explicit acceptance planning. Implementation does not imply
   an accepted end-to-end release; operational and integration validation remain ongoing.
   Case study: /case-studies/zeus.html. Source and detailed development records are private.
 
+- Scenvero (in development, not released): a desktop video editor for Windows combining multi-track,
+  transcript and multicam editing with AI help that shows what it will change before changing it. Its motion
+  engine, Scenvero Studio, is written in Rust and composites layers, keyframes and effects on the GPU.
+  Source is private; do not imply a public download, users or a release date.
+- Farmley (in development): a farm planner for a field, terrace or rooftop. Lays out beds, hydroponics, water,
+  solar and sensors in 2D, offers a 3D walkthrough, and prices the kit from a dated catalog. Source is private.
 - Youmont (in development, founder/product lead, rebranded from OneShot): a creator monetization dashboard
   he designed and built end-to-end as sole developer, at youmont.com. Unifies YouTube channel analytics,
   monetization eligibility tracking, and video performance, backed by an AI coach and an AI thumbnail

@@ -33,8 +33,8 @@ for(const [file,{html}] of documents){
     if(hash && documents.has(relative) && !documents.get(relative).ids.has(decodeURIComponent(hash))) errors.push(`${file}: missing anchor ${link}`);
   }
 }
-for(const file of fs.readdirSync(path.join(root,'api')).filter(f=>f.endsWith('.js'))){
-  try{execFileSync(process.execPath,['--check',path.join(root,'api',file)],{stdio:'pipe'});}catch(e){errors.push(`api/${file}: invalid JavaScript`);}
+for(const dir of ['api','assets']) for(const file of fs.readdirSync(path.join(root,dir)).filter(f=>f.endsWith('.js'))){
+  try{execFileSync(process.execPath,['--check',path.join(root,dir,file)],{stdio:'pipe'});}catch(e){errors.push(`${dir}/${file}: invalid JavaScript`);}
 }
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log(`PASS: ${pages.length} pages — local links, anchors, metadata and JavaScript syntax.`);
