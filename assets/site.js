@@ -199,7 +199,13 @@
   const say = (text, who) => {
     const p = document.createElement('p');
     p.className = who;
-    p.textContent = text;
+    if (who === 'bot') {
+      // Replies can contain light Markdown: show **bold** as bold and "- " as bullets.
+      text.replace(/^#+ +/gm, '').replace(/^[-*] +/gm, '• ').split(/\*\*(.+?)\*\*/).forEach((part, i) => {
+        if (i % 2) p.append(Object.assign(document.createElement('strong'), { textContent: part }));
+        else p.append(part);
+      });
+    } else p.textContent = text;
     log.append(p);
     log.scrollTop = log.scrollHeight;
     return p;
